@@ -1,0 +1,1417 @@
+{
+  "A1_clean_delivered_orders": 473660,
+  "A2_oct_net_revenue": 24441776.73,
+  "A3_cm_per_order_2026-09": 18.13,
+  "A3_cm_per_order_2026-11": -69.92,
+  "A4_cohort_size": 7297,
+  "A4_repeat_30d_pct": 71.5,
+  "A5_repeat_late_pct": 59.18,
+  "A5_repeat_ontime_pct": 72.87,
+  "A5_n_late": 1688,
+  "A5_n_ontime": 46934,
+  "A6_worst_store": "B03",
+  "A6_worst_store_late_share_pct": 68.6,
+  "A6_first_week_above_25pct": "2026-09-07",
+  "A8_conv_v49_pct": 10.227,
+  "A8_conv_v50_pct": 7.731,
+  "A8_weighted_diff_pp": 0.736,
+  "A8_verdict": "better",
+  "A8_by_city": [
+    {
+      "city": "Bengaluru",
+      "diff_pp": 0.709,
+      "w": 506914
+    },
+    {
+      "city": "Delhi",
+      "diff_pp": 0.717,
+      "w": 390896
+    },
+    {
+      "city": "Hyderabad",
+      "diff_pp": 0.746,
+      "w": 311715
+    },
+    {
+      "city": "Jaipur",
+      "diff_pp": 0.752,
+      "w": 899654
+    },
+    {
+      "city": "Lucknow",
+      "diff_pp": 0.673,
+      "w": 898143
+    },
+    {
+      "city": "Mumbai",
+      "diff_pp": 0.738,
+      "w": 449206
+    },
+    {
+      "city": "Pune",
+      "diff_pp": 0.774,
+      "w": 1525241
+    }
+  ],
+  "A9_fest50_orders": 96277,
+  "A9_existing_share_pct": 67.31,
+  "A9_existing_gmv_augsep": 432.09,
+  "A9_existing_gmv_octnov": 409.44,
+  "A10_cac": {
+    "google_ads": 224.82,
+    "meta_ads": 181.06,
+    "referral": 115.74,
+    "influencer": 3711.42
+  },
+  "A10_cheapest": "referral",
+  "A10_costliest": "influencer",
+  "A7_rider_ids": [
+    "RD1598",
+    "RD6214",
+    "RD8567",
+    "RD9255"
+  ],
+  "A7_accounts": 126,
+  "A7_refunded_inr": 2064098.22,
+  "A7_refunds_count": 3124,
+  "A7_share_of_their_orders_by_those_riders": 0.842,
+  "A7_share_of_all_refund_rupees_pct": 57.8,
+  "bridge": {
+    "gmv": {
+      "sep": 430.54,
+      "nov": 396.1,
+      "delta": -34.44
+    },
+    "discount": {
+      "sep": 15.69,
+      "nov": 96.91,
+      "delta": 81.23
+    },
+    "delivery_fee": {
+      "sep": 2.43,
+      "nov": 1.94,
+      "delta": -0.49
+    },
+    "net_revenue": {
+      "sep": 417.28,
+      "nov": 301.12,
+      "delta": -116.16
+    },
+    "cogs": {
+      "sep": 327.21,
+      "nov": 301.04,
+      "delta": -26.17
+    },
+    "rider": {
+      "sep": 47.8,
+      "nov": 49.24,
+      "delta": 1.44
+    },
+    "packaging": {
+      "sep": 6.0,
+      "nov": 6.0,
+      "delta": 0.0
+    },
+    "pg": {
+      "sep": 6.2,
+      "nov": 4.48,
+      "delta": -1.72
+    },
+    "refund": {
+      "sep": 11.95,
+      "nov": 10.29,
+      "delta": -1.66
+    },
+    "cm": {
+      "sep": 18.13,
+      "nov": -69.92,
+      "delta": -88.05
+    },
+    "orders_sep": 58386,
+    "orders_nov": 89033
+  },
+  "dashboard_gap": [
+    {
+      "month": "2026-04",
+      "dashboard_gmv": 19600416,
+      "clean_gmv": 19416703,
+      "gap": 183713,
+      "orders_dashboard": 45997,
+      "orders_clean": 45572
+    },
+    {
+      "month": "2026-05",
+      "dashboard_gmv": 19625720,
+      "clean_gmv": 19425476,
+      "gap": 200245,
+      "orders_dashboard": 46095,
+      "orders_clean": 45627
+    },
+    {
+      "month": "2026-06",
+      "dashboard_gmv": 19751126,
+      "clean_gmv": 19519289,
+      "gap": 231837,
+      "orders_dashboard": 46577,
+      "orders_clean": 46042
+    },
+    {
+      "month": "2026-07",
+      "dashboard_gmv": 21779100,
+      "clean_gmv": 21530798,
+      "gap": 248302,
+      "orders_dashboard": 51095,
+      "orders_clean": 50518
+    },
+    {
+      "month": "2026-08",
+      "dashboard_gmv": 24159292,
+      "clean_gmv": 23837705,
+      "gap": 321587,
+      "orders_dashboard": 56347,
+      "orders_clean": 55624
+    },
+    {
+      "month": "2026-09",
+      "dashboard_gmv": 162794899,
+      "clean_gmv": 25137422,
+      "gap": 137657478,
+      "orders_dashboard": 59164,
+      "orders_clean": 58386
+    },
+    {
+      "month": "2026-10",
+      "dashboard_gmv": 348095013,
+      "clean_gmv": 32464024,
+      "gap": 315630989,
+      "orders_dashboard": 83890,
+      "orders_clean": 82858
+    },
+    {
+      "month": "2026-11",
+      "dashboard_gmv": 383695245,
+      "clean_gmv": 35266176,
+      "gap": 348429069,
+      "orders_dashboard": 89713,
+      "orders_clean": 89033
+    }
+  ],
+  "late_by_store_month": [
+    {
+      "month": "2026-04",
+      "store_id": "B01",
+      "mean": 0.0348,
+      "size": 2557
+    },
+    {
+      "month": "2026-04",
+      "store_id": "B02",
+      "mean": 0.0223,
+      "size": 2599
+    },
+    {
+      "month": "2026-04",
+      "store_id": "B03",
+      "mean": 0.0286,
+      "size": 2767
+    },
+    {
+      "month": "2026-04",
+      "store_id": "B04",
+      "mean": 0.0283,
+      "size": 2793
+    },
+    {
+      "month": "2026-04",
+      "store_id": "D01",
+      "mean": 0.0339,
+      "size": 2092
+    },
+    {
+      "month": "2026-04",
+      "store_id": "D02",
+      "mean": 0.0266,
+      "size": 1992
+    },
+    {
+      "month": "2026-04",
+      "store_id": "D03",
+      "mean": 0.0253,
+      "size": 2015
+    },
+    {
+      "month": "2026-04",
+      "store_id": "D04",
+      "mean": 0.0298,
+      "size": 2081
+    },
+    {
+      "month": "2026-04",
+      "store_id": "H01",
+      "mean": 0.0338,
+      "size": 2187
+    },
+    {
+      "month": "2026-04",
+      "store_id": "H02",
+      "mean": 0.0339,
+      "size": 2301
+    },
+    {
+      "month": "2026-04",
+      "store_id": "H03",
+      "mean": 0.0302,
+      "size": 2386
+    },
+    {
+      "month": "2026-04",
+      "store_id": "J01",
+      "mean": 0.0388,
+      "size": 1314
+    },
+    {
+      "month": "2026-04",
+      "store_id": "J02",
+      "mean": 0.0298,
+      "size": 1445
+    },
+    {
+      "month": "2026-04",
+      "store_id": "L01",
+      "mean": 0.0257,
+      "size": 2609
+    },
+    {
+      "month": "2026-04",
+      "store_id": "M01",
+      "mean": 0.0293,
+      "size": 2692
+    },
+    {
+      "month": "2026-04",
+      "store_id": "M02",
+      "mean": 0.0264,
+      "size": 2382
+    },
+    {
+      "month": "2026-04",
+      "store_id": "M03",
+      "mean": 0.0294,
+      "size": 2176
+    },
+    {
+      "month": "2026-04",
+      "store_id": "M04",
+      "mean": 0.026,
+      "size": 2498
+    },
+    {
+      "month": "2026-04",
+      "store_id": "P01",
+      "mean": 0.0334,
+      "size": 1587
+    },
+    {
+      "month": "2026-04",
+      "store_id": "P02",
+      "mean": 0.0272,
+      "size": 1580
+    },
+    {
+      "month": "2026-04",
+      "store_id": "P03",
+      "mean": 0.023,
+      "size": 1519
+    },
+    {
+      "month": "2026-05",
+      "store_id": "B01",
+      "mean": 0.0294,
+      "size": 2616
+    },
+    {
+      "month": "2026-05",
+      "store_id": "B02",
+      "mean": 0.03,
+      "size": 2603
+    },
+    {
+      "month": "2026-05",
+      "store_id": "B03",
+      "mean": 0.0331,
+      "size": 2873
+    },
+    {
+      "month": "2026-05",
+      "store_id": "B04",
+      "mean": 0.0379,
+      "size": 2741
+    },
+    {
+      "month": "2026-05",
+      "store_id": "D01",
+      "mean": 0.0343,
+      "size": 2012
+    },
+    {
+      "month": "2026-05",
+      "store_id": "D02",
+      "mean": 0.0359,
+      "size": 2115
+    },
+    {
+      "month": "2026-05",
+      "store_id": "D03",
+      "mean": 0.0244,
+      "size": 2046
+    },
+    {
+      "month": "2026-05",
+      "store_id": "D04",
+      "mean": 0.0343,
+      "size": 2101
+    },
+    {
+      "month": "2026-05",
+      "store_id": "H01",
+      "mean": 0.0283,
+      "size": 2296
+    },
+    {
+      "month": "2026-05",
+      "store_id": "H02",
+      "mean": 0.0273,
+      "size": 2235
+    },
+    {
+      "month": "2026-05",
+      "store_id": "H03",
+      "mean": 0.0325,
+      "size": 2310
+    },
+    {
+      "month": "2026-05",
+      "store_id": "J01",
+      "mean": 0.0292,
+      "size": 1231
+    },
+    {
+      "month": "2026-05",
+      "store_id": "J02",
+      "mean": 0.0269,
+      "size": 1373
+    },
+    {
+      "month": "2026-05",
+      "store_id": "L01",
+      "mean": 0.032,
+      "size": 2689
+    },
+    {
+      "month": "2026-05",
+      "store_id": "M01",
+      "mean": 0.0317,
+      "size": 2553
+    },
+    {
+      "month": "2026-05",
+      "store_id": "M02",
+      "mean": 0.0316,
+      "size": 2377
+    },
+    {
+      "month": "2026-05",
+      "store_id": "M03",
+      "mean": 0.0316,
+      "size": 2312
+    },
+    {
+      "month": "2026-05",
+      "store_id": "M04",
+      "mean": 0.0281,
+      "size": 2384
+    },
+    {
+      "month": "2026-05",
+      "store_id": "P01",
+      "mean": 0.0287,
+      "size": 1637
+    },
+    {
+      "month": "2026-05",
+      "store_id": "P02",
+      "mean": 0.0205,
+      "size": 1610
+    },
+    {
+      "month": "2026-05",
+      "store_id": "P03",
+      "mean": 0.0271,
+      "size": 1513
+    },
+    {
+      "month": "2026-06",
+      "store_id": "B01",
+      "mean": 0.0252,
+      "size": 2742
+    },
+    {
+      "month": "2026-06",
+      "store_id": "B02",
+      "mean": 0.0345,
+      "size": 2728
+    },
+    {
+      "month": "2026-06",
+      "store_id": "B03",
+      "mean": 0.0316,
+      "size": 3005
+    },
+    {
+      "month": "2026-06",
+      "store_id": "B04",
+      "mean": 0.0234,
+      "size": 2688
+    },
+    {
+      "month": "2026-06",
+      "store_id": "D01",
+      "mean": 0.0312,
+      "size": 2050
+    },
+    {
+      "month": "2026-06",
+      "store_id": "D02",
+      "mean": 0.0345,
+      "size": 2113
+    },
+    {
+      "month": "2026-06",
+      "store_id": "D03",
+      "mean": 0.0328,
+      "size": 2135
+    },
+    {
+      "month": "2026-06",
+      "store_id": "D04",
+      "mean": 0.0372,
+      "size": 1990
+    },
+    {
+      "month": "2026-06",
+      "store_id": "H01",
+      "mean": 0.0262,
+      "size": 2332
+    },
+    {
+      "month": "2026-06",
+      "store_id": "H02",
+      "mean": 0.0296,
+      "size": 2264
+    },
+    {
+      "month": "2026-06",
+      "store_id": "H03",
+      "mean": 0.0358,
+      "size": 2321
+    },
+    {
+      "month": "2026-06",
+      "store_id": "J01",
+      "mean": 0.0328,
+      "size": 1372
+    },
+    {
+      "month": "2026-06",
+      "store_id": "J02",
+      "mean": 0.0245,
+      "size": 1428
+    },
+    {
+      "month": "2026-06",
+      "store_id": "L01",
+      "mean": 0.0291,
+      "size": 2477
+    },
+    {
+      "month": "2026-06",
+      "store_id": "L02",
+      "mean": 0.0356,
+      "size": 225
+    },
+    {
+      "month": "2026-06",
+      "store_id": "M01",
+      "mean": 0.0278,
+      "size": 2486
+    },
+    {
+      "month": "2026-06",
+      "store_id": "M02",
+      "mean": 0.0303,
+      "size": 2475
+    },
+    {
+      "month": "2026-06",
+      "store_id": "M03",
+      "mean": 0.0328,
+      "size": 2346
+    },
+    {
+      "month": "2026-06",
+      "store_id": "M04",
+      "mean": 0.0364,
+      "size": 2392
+    },
+    {
+      "month": "2026-06",
+      "store_id": "P01",
+      "mean": 0.035,
+      "size": 1514
+    },
+    {
+      "month": "2026-06",
+      "store_id": "P02",
+      "mean": 0.0216,
+      "size": 1525
+    },
+    {
+      "month": "2026-06",
+      "store_id": "P03",
+      "mean": 0.0342,
+      "size": 1434
+    },
+    {
+      "month": "2026-07",
+      "store_id": "B01",
+      "mean": 0.0265,
+      "size": 3096
+    },
+    {
+      "month": "2026-07",
+      "store_id": "B02",
+      "mean": 0.041,
+      "size": 3049
+    },
+    {
+      "month": "2026-07",
+      "store_id": "B03",
+      "mean": 0.0306,
+      "size": 3169
+    },
+    {
+      "month": "2026-07",
+      "store_id": "B04",
+      "mean": 0.0267,
+      "size": 3075
+    },
+    {
+      "month": "2026-07",
+      "store_id": "D01",
+      "mean": 0.0328,
+      "size": 2224
+    },
+    {
+      "month": "2026-07",
+      "store_id": "D02",
+      "mean": 0.0297,
+      "size": 2393
+    },
+    {
+      "month": "2026-07",
+      "store_id": "D03",
+      "mean": 0.0314,
+      "size": 2353
+    },
+    {
+      "month": "2026-07",
+      "store_id": "D04",
+      "mean": 0.0329,
+      "size": 2159
+    },
+    {
+      "month": "2026-07",
+      "store_id": "H01",
+      "mean": 0.031,
+      "size": 2418
+    },
+    {
+      "month": "2026-07",
+      "store_id": "H02",
+      "mean": 0.0396,
+      "size": 2525
+    },
+    {
+      "month": "2026-07",
+      "store_id": "H03",
+      "mean": 0.0329,
+      "size": 2489
+    },
+    {
+      "month": "2026-07",
+      "store_id": "J01",
+      "mean": 0.0282,
+      "size": 1559
+    },
+    {
+      "month": "2026-07",
+      "store_id": "J02",
+      "mean": 0.0312,
+      "size": 1504
+    },
+    {
+      "month": "2026-07",
+      "store_id": "L01",
+      "mean": 0.0284,
+      "size": 2325
+    },
+    {
+      "month": "2026-07",
+      "store_id": "L02",
+      "mean": 0.0173,
+      "size": 695
+    },
+    {
+      "month": "2026-07",
+      "store_id": "M01",
+      "mean": 0.1447,
+      "size": 2661
+    },
+    {
+      "month": "2026-07",
+      "store_id": "M02",
+      "mean": 0.1459,
+      "size": 2509
+    },
+    {
+      "month": "2026-07",
+      "store_id": "M03",
+      "mean": 0.1437,
+      "size": 2463
+    },
+    {
+      "month": "2026-07",
+      "store_id": "M04",
+      "mean": 0.1261,
+      "size": 2483
+    },
+    {
+      "month": "2026-07",
+      "store_id": "M05",
+      "mean": 0.1507,
+      "size": 272
+    },
+    {
+      "month": "2026-07",
+      "store_id": "P01",
+      "mean": 0.0327,
+      "size": 1745
+    },
+    {
+      "month": "2026-07",
+      "store_id": "P02",
+      "mean": 0.0298,
+      "size": 1712
+    },
+    {
+      "month": "2026-07",
+      "store_id": "P03",
+      "mean": 0.0366,
+      "size": 1640
+    },
+    {
+      "month": "2026-08",
+      "store_id": "B01",
+      "mean": 0.0311,
+      "size": 3020
+    },
+    {
+      "month": "2026-08",
+      "store_id": "B02",
+      "mean": 0.0318,
+      "size": 3085
+    },
+    {
+      "month": "2026-08",
+      "store_id": "B03",
+      "mean": 0.026,
+      "size": 3073
+    },
+    {
+      "month": "2026-08",
+      "store_id": "B04",
+      "mean": 0.0331,
+      "size": 2899
+    },
+    {
+      "month": "2026-08",
+      "store_id": "B05",
+      "mean": 0.0326,
+      "size": 1044
+    },
+    {
+      "month": "2026-08",
+      "store_id": "D01",
+      "mean": 0.0307,
+      "size": 2608
+    },
+    {
+      "month": "2026-08",
+      "store_id": "D02",
+      "mean": 0.0302,
+      "size": 2547
+    },
+    {
+      "month": "2026-08",
+      "store_id": "D03",
+      "mean": 0.034,
+      "size": 2647
+    },
+    {
+      "month": "2026-08",
+      "store_id": "D04",
+      "mean": 0.0292,
+      "size": 2465
+    },
+    {
+      "month": "2026-08",
+      "store_id": "H01",
+      "mean": 0.0291,
+      "size": 2678
+    },
+    {
+      "month": "2026-08",
+      "store_id": "H02",
+      "mean": 0.0308,
+      "size": 3018
+    },
+    {
+      "month": "2026-08",
+      "store_id": "H03",
+      "mean": 0.0312,
+      "size": 2918
+    },
+    {
+      "month": "2026-08",
+      "store_id": "J01",
+      "mean": 0.037,
+      "size": 1785
+    },
+    {
+      "month": "2026-08",
+      "store_id": "J02",
+      "mean": 0.0345,
+      "size": 1683
+    },
+    {
+      "month": "2026-08",
+      "store_id": "L01",
+      "mean": 0.0277,
+      "size": 2169
+    },
+    {
+      "month": "2026-08",
+      "store_id": "L02",
+      "mean": 0.0217,
+      "size": 967
+    },
+    {
+      "month": "2026-08",
+      "store_id": "M01",
+      "mean": 0.0301,
+      "size": 2695
+    },
+    {
+      "month": "2026-08",
+      "store_id": "M02",
+      "mean": 0.031,
+      "size": 2548
+    },
+    {
+      "month": "2026-08",
+      "store_id": "M03",
+      "mean": 0.0301,
+      "size": 2590
+    },
+    {
+      "month": "2026-08",
+      "store_id": "M04",
+      "mean": 0.034,
+      "size": 2498
+    },
+    {
+      "month": "2026-08",
+      "store_id": "M05",
+      "mean": 0.027,
+      "size": 1038
+    },
+    {
+      "month": "2026-08",
+      "store_id": "P01",
+      "mean": 0.0341,
+      "size": 1935
+    },
+    {
+      "month": "2026-08",
+      "store_id": "P02",
+      "mean": 0.0339,
+      "size": 1919
+    },
+    {
+      "month": "2026-08",
+      "store_id": "P03",
+      "mean": 0.0334,
+      "size": 1795
+    },
+    {
+      "month": "2026-09",
+      "store_id": "B01",
+      "mean": 0.0267,
+      "size": 3076
+    },
+    {
+      "month": "2026-09",
+      "store_id": "B02",
+      "mean": 0.0313,
+      "size": 2972
+    },
+    {
+      "month": "2026-09",
+      "store_id": "B03",
+      "mean": 0.4329,
+      "size": 2904
+    },
+    {
+      "month": "2026-09",
+      "store_id": "B04",
+      "mean": 0.031,
+      "size": 2903
+    },
+    {
+      "month": "2026-09",
+      "store_id": "B05",
+      "mean": 0.0293,
+      "size": 1842
+    },
+    {
+      "month": "2026-09",
+      "store_id": "D01",
+      "mean": 0.0324,
+      "size": 2682
+    },
+    {
+      "month": "2026-09",
+      "store_id": "D02",
+      "mean": 0.028,
+      "size": 2641
+    },
+    {
+      "month": "2026-09",
+      "store_id": "D03",
+      "mean": 0.034,
+      "size": 2560
+    },
+    {
+      "month": "2026-09",
+      "store_id": "D04",
+      "mean": 0.0286,
+      "size": 2621
+    },
+    {
+      "month": "2026-09",
+      "store_id": "H01",
+      "mean": 0.024,
+      "size": 2787
+    },
+    {
+      "month": "2026-09",
+      "store_id": "H02",
+      "mean": 0.0308,
+      "size": 3118
+    },
+    {
+      "month": "2026-09",
+      "store_id": "H03",
+      "mean": 0.0274,
+      "size": 3033
+    },
+    {
+      "month": "2026-09",
+      "store_id": "H04",
+      "mean": 0.0262,
+      "size": 611
+    },
+    {
+      "month": "2026-09",
+      "store_id": "J01",
+      "mean": 0.0323,
+      "size": 1794
+    },
+    {
+      "month": "2026-09",
+      "store_id": "J02",
+      "mean": 0.0297,
+      "size": 1682
+    },
+    {
+      "month": "2026-09",
+      "store_id": "L01",
+      "mean": 0.0308,
+      "size": 2045
+    },
+    {
+      "month": "2026-09",
+      "store_id": "L02",
+      "mean": 0.0221,
+      "size": 1178
+    },
+    {
+      "month": "2026-09",
+      "store_id": "M01",
+      "mean": 0.0331,
+      "size": 2776
+    },
+    {
+      "month": "2026-09",
+      "store_id": "M02",
+      "mean": 0.0304,
+      "size": 2695
+    },
+    {
+      "month": "2026-09",
+      "store_id": "M03",
+      "mean": 0.0281,
+      "size": 2637
+    },
+    {
+      "month": "2026-09",
+      "store_id": "M04",
+      "mean": 0.026,
+      "size": 2496
+    },
+    {
+      "month": "2026-09",
+      "store_id": "M05",
+      "mean": 0.0313,
+      "size": 1534
+    },
+    {
+      "month": "2026-09",
+      "store_id": "P01",
+      "mean": 0.0279,
+      "size": 1902
+    },
+    {
+      "month": "2026-09",
+      "store_id": "P02",
+      "mean": 0.0331,
+      "size": 2026
+    },
+    {
+      "month": "2026-09",
+      "store_id": "P03",
+      "mean": 0.0257,
+      "size": 1871
+    },
+    {
+      "month": "2026-10",
+      "store_id": "B01",
+      "mean": 0.0566,
+      "size": 4083
+    },
+    {
+      "month": "2026-10",
+      "store_id": "B02",
+      "mean": 0.0568,
+      "size": 4088
+    },
+    {
+      "month": "2026-10",
+      "store_id": "B03",
+      "mean": 0.6825,
+      "size": 3150
+    },
+    {
+      "month": "2026-10",
+      "store_id": "B04",
+      "mean": 0.0511,
+      "size": 4133
+    },
+    {
+      "month": "2026-10",
+      "store_id": "B05",
+      "mean": 0.0652,
+      "size": 3437
+    },
+    {
+      "month": "2026-10",
+      "store_id": "D01",
+      "mean": 0.0561,
+      "size": 3815
+    },
+    {
+      "month": "2026-10",
+      "store_id": "D02",
+      "mean": 0.0593,
+      "size": 3713
+    },
+    {
+      "month": "2026-10",
+      "store_id": "D03",
+      "mean": 0.0584,
+      "size": 3631
+    },
+    {
+      "month": "2026-10",
+      "store_id": "D04",
+      "mean": 0.0605,
+      "size": 3701
+    },
+    {
+      "month": "2026-10",
+      "store_id": "H01",
+      "mean": 0.0568,
+      "size": 3785
+    },
+    {
+      "month": "2026-10",
+      "store_id": "H02",
+      "mean": 0.0591,
+      "size": 4161
+    },
+    {
+      "month": "2026-10",
+      "store_id": "H03",
+      "mean": 0.063,
+      "size": 4270
+    },
+    {
+      "month": "2026-10",
+      "store_id": "H04",
+      "mean": 0.0606,
+      "size": 1617
+    },
+    {
+      "month": "2026-10",
+      "store_id": "J01",
+      "mean": 0.0622,
+      "size": 2541
+    },
+    {
+      "month": "2026-10",
+      "store_id": "J02",
+      "mean": 0.0651,
+      "size": 2521
+    },
+    {
+      "month": "2026-10",
+      "store_id": "L01",
+      "mean": 0.0552,
+      "size": 2864
+    },
+    {
+      "month": "2026-10",
+      "store_id": "L02",
+      "mean": 0.0554,
+      "size": 1841
+    },
+    {
+      "month": "2026-10",
+      "store_id": "M01",
+      "mean": 0.0578,
+      "size": 3756
+    },
+    {
+      "month": "2026-10",
+      "store_id": "M02",
+      "mean": 0.0617,
+      "size": 3677
+    },
+    {
+      "month": "2026-10",
+      "store_id": "M03",
+      "mean": 0.0636,
+      "size": 3681
+    },
+    {
+      "month": "2026-10",
+      "store_id": "M04",
+      "mean": 0.056,
+      "size": 3641
+    },
+    {
+      "month": "2026-10",
+      "store_id": "M05",
+      "mean": 0.0639,
+      "size": 2442
+    },
+    {
+      "month": "2026-10",
+      "store_id": "P01",
+      "mean": 0.064,
+      "size": 2640
+    },
+    {
+      "month": "2026-10",
+      "store_id": "P02",
+      "mean": 0.0579,
+      "size": 2865
+    },
+    {
+      "month": "2026-10",
+      "store_id": "P03",
+      "mean": 0.0652,
+      "size": 2805
+    },
+    {
+      "month": "2026-11",
+      "store_id": "B01",
+      "mean": 0.0539,
+      "size": 4252
+    },
+    {
+      "month": "2026-11",
+      "store_id": "B02",
+      "mean": 0.0604,
+      "size": 4303
+    },
+    {
+      "month": "2026-11",
+      "store_id": "B03",
+      "mean": 0.686,
+      "size": 3102
+    },
+    {
+      "month": "2026-11",
+      "store_id": "B04",
+      "mean": 0.0563,
+      "size": 4176
+    },
+    {
+      "month": "2026-11",
+      "store_id": "B05",
+      "mean": 0.0564,
+      "size": 4079
+    },
+    {
+      "month": "2026-11",
+      "store_id": "D01",
+      "mean": 0.0523,
+      "size": 4093
+    },
+    {
+      "month": "2026-11",
+      "store_id": "D02",
+      "mean": 0.0591,
+      "size": 4114
+    },
+    {
+      "month": "2026-11",
+      "store_id": "D03",
+      "mean": 0.0522,
+      "size": 3988
+    },
+    {
+      "month": "2026-11",
+      "store_id": "D04",
+      "mean": 0.0589,
+      "size": 3889
+    },
+    {
+      "month": "2026-11",
+      "store_id": "H01",
+      "mean": 0.0607,
+      "size": 3770
+    },
+    {
+      "month": "2026-11",
+      "store_id": "H02",
+      "mean": 0.0555,
+      "size": 4339
+    },
+    {
+      "month": "2026-11",
+      "store_id": "H03",
+      "mean": 0.0608,
+      "size": 4392
+    },
+    {
+      "month": "2026-11",
+      "store_id": "H04",
+      "mean": 0.0651,
+      "size": 2104
+    },
+    {
+      "month": "2026-11",
+      "store_id": "J01",
+      "mean": 0.0554,
+      "size": 2833
+    },
+    {
+      "month": "2026-11",
+      "store_id": "J02",
+      "mean": 0.0673,
+      "size": 2661
+    },
+    {
+      "month": "2026-11",
+      "store_id": "L01",
+      "mean": 0.0573,
+      "size": 2932
+    },
+    {
+      "month": "2026-11",
+      "store_id": "L02",
+      "mean": 0.0548,
+      "size": 2225
+    },
+    {
+      "month": "2026-11",
+      "store_id": "M01",
+      "mean": 0.0608,
+      "size": 4044
+    },
+    {
+      "month": "2026-11",
+      "store_id": "M02",
+      "mean": 0.0516,
+      "size": 3837
+    },
+    {
+      "month": "2026-11",
+      "store_id": "M03",
+      "mean": 0.0603,
+      "size": 3949
+    },
+    {
+      "month": "2026-11",
+      "store_id": "M04",
+      "mean": 0.0575,
+      "size": 3916
+    },
+    {
+      "month": "2026-11",
+      "store_id": "M05",
+      "mean": 0.0586,
+      "size": 3038
+    },
+    {
+      "month": "2026-11",
+      "store_id": "P01",
+      "mean": 0.0544,
+      "size": 2902
+    },
+    {
+      "month": "2026-11",
+      "store_id": "P02",
+      "mean": 0.0553,
+      "size": 3090
+    },
+    {
+      "month": "2026-11",
+      "store_id": "P03",
+      "mean": 0.0556,
+      "size": 3005
+    }
+  ],
+  "monthly_refunds": [
+    {
+      "month": "2026-04",
+      "refund": 142771.46,
+      "net": 18972923.34,
+      "orders": 45572,
+      "refund_pct_of_net": 0.75
+    },
+    {
+      "month": "2026-05",
+      "refund": 139732.72,
+      "net": 18912340.74,
+      "orders": 45627,
+      "refund_pct_of_net": 0.74
+    },
+    {
+      "month": "2026-06",
+      "refund": 148734.47,
+      "net": 18950693.68,
+      "orders": 46042,
+      "refund_pct_of_net": 0.78
+    },
+    {
+      "month": "2026-07",
+      "refund": 168168.83,
+      "net": 20881921.29,
+      "orders": 50518,
+      "refund_pct_of_net": 0.81
+    },
+    {
+      "month": "2026-08",
+      "refund": 381072.19,
+      "net": 23103708.71,
+      "orders": 55624,
+      "refund_pct_of_net": 1.65
+    },
+    {
+      "month": "2026-09",
+      "refund": 697454.24,
+      "net": 24363495.98,
+      "orders": 58386,
+      "refund_pct_of_net": 2.86
+    },
+    {
+      "month": "2026-10",
+      "refund": 970734.78,
+      "net": 24441776.73,
+      "orders": 82858,
+      "refund_pct_of_net": 3.97
+    },
+    {
+      "month": "2026-11",
+      "refund": 916104.0,
+      "net": 26810043.45,
+      "orders": 89033,
+      "refund_pct_of_net": 3.42
+    }
+  ],
+  "cohorts": [
+    {
+      "cohort": "2026-04",
+      "customers": 18075,
+      "repeat30_pct": 75.86
+    },
+    {
+      "cohort": "2026-05",
+      "customers": 7578,
+      "repeat30_pct": 68.69
+    },
+    {
+      "cohort": "2026-06",
+      "customers": 7035,
+      "repeat30_pct": 69.99
+    },
+    {
+      "cohort": "2026-07",
+      "customers": 7508,
+      "repeat30_pct": 70.95
+    },
+    {
+      "cohort": "2026-08",
+      "customers": 8426,
+      "repeat30_pct": 71.56
+    },
+    {
+      "cohort": "2026-09",
+      "customers": 8801,
+      "repeat30_pct": 70.41
+    },
+    {
+      "cohort": "2026-10",
+      "customers": 12142,
+      "repeat30_pct": 72.72
+    },
+    {
+      "cohort": "2026-11",
+      "customers": 12685,
+      "repeat30_pct": 51.81
+    }
+  ]
+}
